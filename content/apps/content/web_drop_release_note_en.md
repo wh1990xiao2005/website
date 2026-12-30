@@ -6,6 +6,42 @@ title: "Release Note"
 
 ---
 
+## V2.4.1 (December 30, 2026)
+
+### Release Note
+
+ - Upgraded Flutter to 3.47.9.
+ - Bug Fixes and Performance Improvements.
+
+---
+
+## V2.4.0 (July 10, 2026)
+
+### Release Note
+
+ - Added FTP mode sharing
+ - Improved QR code popup styling
+ - Improved web page button styling
+ - Optimized layout for received share results
+
+---
+
+## V2.3.4 (July 8, 2026)
+
+### Release Note
+
+ - Stability Enhancement
+
+---
+
+## V2.3.3 (July 7, 2026)
+
+### Release Note
+
+ - Stability Enhancement
+
+---
+
 ## V2.3.0（2026年6月30日）
 
 ### 更新日志
